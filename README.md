@@ -25,6 +25,7 @@ Most of my work is private client code, so this table shows what I built and wha
 | Repo | What it shows |
 |---|---|
 | [**llm-number-guard**](https://github.com/FaheemAhmed210/llm-number-guard) | Stops LLM answers from inventing numbers: checks every figure against the tool results it came from, and retries the model with feedback. TypeScript, zero dependencies, 38 tests, CI on Node 18, 20 and 22. |
+| [**provably-fair-games**](https://github.com/FaheemAhmed210/provably-fair-games) | Provably fair Dice, Crash and Mines: commit-reveal seeds, player-side verification, an exact house edge checked by simulating up to 200,000 bets per game, and responsible-gaming limits. TypeScript, zero dependencies, 42 tests. |
 | [**Portfolio**](https://github.com/FaheemAhmed210/FaheemAhmed210.github.io) | My portfolio site, drawn as a metro map of my career. Live at [faheemahmed210.github.io](https://faheemahmed210.github.io). |
 
 ## 💻 Tech stack
